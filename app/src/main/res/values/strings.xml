@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">الميزان - إدارة مكاتب المحاماة</string>
-    <string name="app_tagline">العدالة والدقة في إدارة القضايا والجلسات</string>
-    <string name="alarm_channel_name">تنبيهات الجلسات القضائية العاجلة</string>
-    <string name="alarm_channel_desc">تنبيهات ملء الشاشة قبل مواعيد الجلسات القضائية</string>
+    <string name="app_name">ميزان العدالة - إدارة القضايا</string>
+    <string name="office_subtitle">نظام إدارة مكاتب المحاماة والاستشارات القانونية</string>
 </resources>

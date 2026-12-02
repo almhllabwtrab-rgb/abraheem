@@ -1,1 +1,2 @@
--keep class com.almizan.lawfirm.data.local.entity.** { *; }
+-keep class com.lawfirm.manager.data.local.entity.** { *; }
+-keep class com.lawfirm.manager.data.local.dao.** { *; }

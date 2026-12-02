@@ -1,0 +1,26 @@
+package com.lawfirm.manager.data.local.entity
+
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "payments",
+    foreignKeys = [
+        ForeignKey(
+            entity = CaseEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["caseId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("caseId")]
+)
+data class PaymentEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val caseId: Long,
+    val amount: Double,
+    val paymentDateMillis: Long = System.currentTimeMillis(),
+    val note: String
+)
