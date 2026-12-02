@@ -1,0 +1,1 @@
+-keep class com.almizan.lawfirm.data.local.entity.** { *; }
